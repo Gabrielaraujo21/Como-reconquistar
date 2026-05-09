@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Passos Para Reconquistar Sua Mulher — A Psicóloga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&family=Oswald:wght@600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-tokens.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--color-bg-base);
+      color: var(--color-text-primary);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── LAYOUT ── */
+    .wrap  { max-width: 1060px; margin: 0 auto; padding: 0 48px; }
+    .wrap--wide { max-width: 1240px; margin: 0 auto; padding: 0 48px; }
+    section { padding: 96px 0; }
+
+    @media (max-width: 768px) {
+      .wrap, .wrap--wide { padding: 0 24px; }
+      section { padding: 64px 0; }
+    }
+
+    /* ── TIPO SCALE ── */
+    .t-display {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+    }
+    .t-serif {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .t-mono {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .t-body  { font-size: 15px; color: #D0D0D0; line-height: 1.65; }
+    .t-small { font-size: 13px; color: #C0C0C0; line-height: 1.6; }
+
+    /* ── EYEBROW ── */
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    /* ── DIVIDER ── */
+    .rule {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      margin: 48px 0;
+    }
+
+    /* ── BADGE ── */
+    .badge {
+      display: inline-flex;
+      padding: 3px 10px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      background: rgba(61,43,0,0.9);
+      color: var(--color-accent);
+      border: 1px solid rgba(226,184,0,0.22);
+    }
+
+    /* ── BOTÃO GOLD (gradient border) ── */
+    .btn-gold {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      border-radius: 11px;
+      padding: 1px;
+      background-image: linear-gradient(144deg,
+        rgba(226,184,0,0.85),
+        rgba(226,184,0,0.22) 50%,
+        rgba(226,184,0,0.65));
+      box-shadow: 0 8px 20px -4px rgba(226,184,0,0.15);
+      transition: box-shadow 280ms ease-out, transform 280ms ease-out;
+      user-select: none;
+    }
+    .btn-gold:hover {
+      box-shadow: 0 12px 32px -6px rgba(226,184,0,0.35);
+      transform: translateY(-2px);
+    }
+    .btn-gold__inner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 36px;
+      border-radius: 10px;
+      background: rgba(8,8,8,0.9);
+      color: var(--color-accent);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: background 280ms ease-out;
+    }
+    .btn-gold:hover .btn-gold__inner { background: rgba(8,8,8,0.7); }
+    .btn-gold__arrow { transition: transform 280ms ease-out; flex-shrink: 0; }
+    .btn-gold:hover .btn-gold__arrow { transform: translateX(3px); }
+
+    /* ── VERDADE CRUA ── */
+    .vc {
+      border-left: 2px solid var(--color-accent);
+      padding: 16px 20px;
+      background: #1A1612;
+      border-radius: 0 8px 8px 0;
+      margin: 28px 0;
+    }
+    .vc__label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 8px; }
+    .vc__text  { font-family: var(--font-display); font-style: italic; font-size: 16px; line-height: 1.4; color: #F0EDE8; }
+
+    /* ── CARD ── */
+    .card {
+      background: #141414;
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 11px;
+      padding: 20px;
+      box-shadow: 0 2px 0 rgba(255,255,255,0.03), 0 4px 16px rgba(0,0,0,0.5);
+      transition: transform 240ms ease-out, box-shadow 240ms ease-out;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 2px 0 rgba(255,255,255,0.05), 0 12px 36px rgba(0,0,0,0.65); }
+
+    /* ── NOISE OVERLAY ── */
+    .noise { position: relative; isolation: isolate; }
+    .noise::after {
+      content: '';
+      position: absolute; inset: 0;
+      pointer-events: none; border-radius: inherit;
+      opacity: 0.04;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 200px 200px; mix-blend-mode: overlay; z-index: 1;
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .a1 { animation: fadeUp 650ms cubic-bezier(0.05,0.7,0.1,1) 80ms  both; }
+    .a2 { animation: fadeUp 650ms cubic-bezier(0.05,0.7,0.1,1) 220ms both; }
+    .a3 { animation: fadeUp 650ms cubic-bezier(0.05,0.7,0.1,1) 360ms both; }
+    .a4 { animation: fadeUp 650ms cubic-bezier(0.05,0.7,0.1,1) 500ms both; }
+
+    /* ════════ HERO ════════ */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      padding: 0; /* cancela o padding global de section */
+    }
+
+    /* lado esquerdo — texto */
+    .hero-left {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px 48px 80px 7vw;
+    }
+
+    /* lado direito — foto em box */
+    .hero-right {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 56px 60px 20px;
+    }
+
+    /* box com glow gold */
+    .hero-foto-box {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      aspect-ratio: 3 / 4;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow:
+        0 0 0 1px rgba(226,184,0,0.28),
+        0 0 28px rgba(226,184,0,0.22),
+        0 0 70px rgba(226,184,0,0.10),
+        0 24px 64px rgba(0,0,0,0.7);
+    }
+
+    /* borda gradiente gold no canto superior */
+    .hero-foto-box::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 17px;
+      background: linear-gradient(140deg,
+        rgba(226,184,0,0.65) 0%,
+        rgba(226,184,0,0.12) 35%,
+        transparent 60%
+      );
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* linha top luminosa */
+    .hero-foto-box::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 12%; right: 12%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226,184,0,0.85) 30%, rgba(226,184,0,0.85) 70%, transparent);
+      z-index: 3;
+    }
+
+    .hero-foto {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: brightness(0.82) contrast(1.05) saturate(0.88);
+    }
+
+    /* UnicornStudio background — só na esquerda */
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0; overflow: hidden;
+      grid-column: 1 / -1;
+    }
+    .hero-bg > div,
+    .hero-bg canvas {
+      position: absolute !important;
+      top: 50% !important; left: 50% !important;
+      transform: translate(-50%, -50%) !important;
+      width: 120vw !important;
+      height: 67.5vw !important;
+      min-height: 115vh !important;
+      min-width: 180vh !important;
+    }
+
+    /* overlay apenas sobre o texto (esquerda) */
+    .hero-overlay {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        radial-gradient(ellipse 80% 60% at 0% 30%, rgba(226,184,0,0.08) 0%, transparent 60%),
+        linear-gradient(to right, rgba(8,8,8,0.82) 0%, rgba(8,8,8,0.5) 50%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .hero-topline {
+      position: absolute; top: 0; left: 0; right: 50%; height: 1px; z-index: 4;
+      background: linear-gradient(90deg, rgba(226,184,0,0.65) 0%, rgba(226,184,0,0.3) 70%, transparent 100%);
+    }
+
+    .hero-h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3.2vw, 3.6rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+      margin: 20px 0 16px;
+    }
+    .hero-h1 .gold { color: var(--color-accent); }
+    .hero-h1 .serif {
+      font-family: var(--font-display);
+      font-style: italic; text-transform: none;
+      font-size: 0.56em; font-weight: 700;
+      letter-spacing: 0; display: block;
+      color: #C4C4C4;
+      line-height: 1.35;
+      margin-top: 14px;
+    }
+
+    .hero-sub { font-size: 15px; color: #C8C8C8; max-width: 420px; margin: 0 0 32px; line-height: 1.65; }
+
+    .hero-meta {
+      margin-top: 24px;
+      font-family: var(--font-mono); font-size: 10px;
+      color: #888; letter-spacing: 0.18em; text-transform: uppercase;
+    }
+
+    @media (max-width: 860px) {
+      #hero { grid-template-columns: 1fr; }
+      .hero-right { display: none; }
+      .hero-left { padding: 100px 28px 72px; }
+    }
+
+    /* ════════ AGITAÇÃO ════════ */
+    #agitacao { background: #080808; }
+
+    /* ════════ DIAGNÓSTICO ════════ */
+    #diagnostico {
+      background:
+        radial-gradient(ellipse 55% 40% at -5% 0%, rgba(226,184,0,0.09) 0%, transparent 60%),
+        #080808;
+    }
+
+    /* ════════ AUTORA ════════ */
+    #autora {
+      background: #0E0E0E;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      overflow: hidden;
+    }
+
+    .autora-grid {
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .autora-foto-wrap {
+      position: relative;
+      border-radius: 11px;
+      overflow: hidden;
+    }
+
+    /* borda gold gradiente na foto */
+    .autora-foto-wrap::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: 12px;
+      background: linear-gradient(160deg, rgba(226,184,0,0.55) 0%, rgba(226,184,0,0.08) 40%, transparent 70%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* fade para preto na base */
+    .autora-foto-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 45%;
+      background: linear-gradient(to top, #0E0E0E 0%, transparent 100%);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .autora-foto {
+      display: block;
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 11px;
+      filter: brightness(0.88) contrast(1.05);
+    }
+
+    /* nome sobre a foto */
+    .autora-foto-name {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      z-index: 3;
+    }
+
+    @media (max-width: 860px) {
+      .autora-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .autora-foto { height: 340px; object-position: center 20%; }
+    }
+
+    /* ════════ PASSOS ════════ */
+    #passos {
+      background:
+        radial-gradient(ellipse 50% 40% at 105% 0%, rgba(226,184,0,0.08) 0%, transparent 55%),
+        #080808;
+    }
+
+    .passos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .passo {
+      display: flex; gap: 14px; align-items: flex-start;
+      padding: 16px 18px;
+      background: #111;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 11px;
+      transition: transform 240ms ease-out, box-shadow 240ms ease-out;
+    }
+    .passo:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.55); }
+
+    .passo-num {
+      font-family: var(--font-heading); font-size: 15px; font-weight: 700;
+      color: var(--color-accent); line-height: 1.3; flex-shrink: 0; width: 24px;
+    }
+    .passo-title { font-size: 13px; font-weight: 600; color: #E0E0E0; margin-bottom: 4px; }
+    .passo-desc  { font-size: 12px; color: #C0C0C0; line-height: 1.55; }
+
+    .bonus {
+      grid-column: 1 / -1;
+      background: rgba(61,43,0,0.35);
+      border: 1px solid rgba(226,184,0,0.18);
+      border-radius: 11px;
+      padding: 18px 22px;
+      display: flex; align-items: flex-start; gap: 14px;
+      position: relative;
+    }
+    .bonus::before {
+      content: '';
+      position: absolute; top: 0; left: 14px; right: 14px; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226,184,0,0.55) 30%, rgba(226,184,0,0.55) 70%, transparent);
+    }
+    .bonus-star { color: var(--color-accent); font-size: 16px; flex-shrink: 0; margin-top: 2px; }
+    .bonus-title { font-size: 13px; font-weight: 600; color: var(--color-accent); margin-bottom: 4px; }
+    .bonus-desc  { font-size: 12px; color: #C0C0C0; line-height: 1.55; }
+
+    /* ════════ PROVA ════════ */
+    #prova {
+      background: #0E0E0E;
+      border-top: 1px solid rgba(255,255,255,0.04);
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .depo-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }
+
+    .depo {
+      background: #141414;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 11px; padding: 22px;
+    }
+    .depo-quote {
+      font-family: var(--font-display); font-style: italic;
+      font-size: 15px; line-height: 1.5; color: #C4C4C4; margin-bottom: 14px;
+    }
+    .depo-meta { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent); }
+
+    /* ════════ OFERTA ════════ */
+    #oferta {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -5%, rgba(226,184,0,0.12) 0%, transparent 60%),
+        radial-gradient(ellipse 100% 35% at 50% 110%, rgba(80,40,0,0.28) 0%, transparent 65%),
+        #080808;
+    }
+
+    .oferta-box {
+      background: #111;
+      border: 1px solid rgba(226,184,0,0.18);
+      border-radius: 11px;
+      padding: 40px 40px;
+      text-align: center;
+      position: relative; overflow: hidden;
+      max-width: 560px;
+      margin: 0 auto;
+      box-shadow: inset 0 1px 0 rgba(226,184,0,0.12), 0 20px 60px rgba(0,0,0,0.7);
+    }
+    .oferta-box::before {
+      content: '';
+      position: absolute; top: 0; left: 16%; right: 16%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226,184,0,0.7) 30%, rgba(226,184,0,0.7) 70%, transparent);
+    }
+
+    .oferta-itens {
+      list-style: none; text-align: left;
+      display: flex; flex-direction: column; gap: 10px;
+      margin: 20px 0;
+    }
+    .oferta-item { display: flex; gap: 10px; font-size: 14px; color: #D0D0D0; }
+    .oferta-item strong { color: #FFFFFF; }
+    .oferta-icon { color: var(--color-accent); flex-shrink: 0; }
+
+    .preco-de  { font-size: 14px; color: #3A3A3A; text-decoration: line-through; margin-bottom: 4px; }
+    .preco-por { font-family: var(--font-heading); font-size: clamp(2.2rem,5vw,3.2rem); font-weight: 700; color: var(--color-accent); line-height: 1; }
+    .preco-sub { font-family: var(--font-mono); font-size: 10px; color: #444; letter-spacing: 0.15em; text-transform: uppercase; margin: 8px 0 28px; }
+
+    /* ════════ GARANTIA ════════ */
+    #garantia { background: #080808; }
+
+    .garantia-box {
+      display: flex; align-items: center; gap: 28px;
+      background: #111; border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 11px; padding: 28px 32px;
+    }
+    .garantia-icon { font-size: 2.2rem; flex-shrink: 0; }
+    .garantia-title { font-family: var(--font-heading); font-size: 18px; text-transform: uppercase; margin-bottom: 8px; }
+    .garantia-text  { font-size: 13px; color: #C4C4C4; line-height: 1.6; }
+    .garantia-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    .garantia-chip  {
+      font-family: var(--font-mono); font-size: 10px; color: var(--color-accent);
+      letter-spacing: 0.14em; text-transform: uppercase;
+      padding: 3px 10px; border: 1px solid rgba(226,184,0,0.22);
+      border-radius: 999px; background: rgba(61,43,0,0.5);
+    }
+
+    /* ════════ FAQ ════════ */
+    #faq { background: #080808; border-top: 1px solid rgba(255,255,255,0.04); }
+
+    .faq-item { border: 1px solid rgba(255,255,255,0.06); border-radius: 11px; overflow: hidden; margin-bottom: 8px; }
+
+    .faq-q {
+      width: 100%; background: #111; border: none; cursor: pointer;
+      padding: 18px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      text-align: left; font-family: var(--font-body); font-size: 14px; font-weight: 500;
+      color: #C4C4C4; transition: background 180ms, color 180ms;
+    }
+    .faq-q:hover { background: #161616; }
+    .faq-icon { color: var(--color-accent); font-size: 18px; flex-shrink: 0; font-family: var(--font-heading); line-height: 1; transition: transform 280ms ease-out; }
+
+    .faq-a {
+      display: none; padding: 14px 20px 18px;
+      font-size: 13px; color: #C4C4C4; line-height: 1.65;
+      background: #0E0E0E; border-top: 1px solid rgba(255,255,255,0.04);
+    }
+
+    .faq-item.open .faq-a  { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-item.open .faq-q  { background: #141414; color: var(--color-accent); }
+
+    /* ════════ CTA FINAL ════════ */
+    #cta-final {
+      background:
+        radial-gradient(ellipse 75% 50% at 50% -5%, rgba(226,184,0,0.13) 0%, transparent 60%),
+        radial-gradient(ellipse 100% 35% at 50% 110%, rgba(80,40,0,0.3) 0%, transparent 65%),
+        #080808;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    #cta-final::before {
+      content: '';
+      position: absolute; top: 0; left: 20%; right: 20%; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226,184,0,0.45) 30%, rgba(226,184,0,0.45) 70%, transparent);
+    }
+
+    /* ════════ FOOTER ════════ */
+    footer {
+      padding: 32px 0; border-top: 1px solid rgba(255,255,255,0.04); text-align: center;
+    }
+    footer p { font-family: var(--font-mono); font-size: 10px; color: #222; letter-spacing: 0.18em; text-transform: uppercase; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      .passos-grid { grid-template-columns: 1fr; }
+      .depo-grid   { grid-template-columns: 1fr; }
+      .garantia-box { flex-direction: column; }
+      .oferta-box  { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════ HERO ════════ -->
+<section id="hero">
+
+  <!-- UnicornStudio bg -->
+  <div class="hero-bg">
+    <div data-us-project="N9XzvQXu7fA5SY2ewADJ"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-topline"></div>
+
+  <!-- ESQUERDA — texto -->
+  <div class="hero-left">
+
+    <span class="eyebrow a1">Psicologia Evolutiva · Neurociência Comportamental</span>
+
+    <h1 class="hero-h1 a2">
+      Ela não está indo<br>
+      embora porque<br>
+      você não a <span class="gold">ama.</span>
+      <span class="serif">Está indo embora porque você amou da forma errada — por anos.</span>
+    </h1>
+
+    <p class="hero-sub a3">
+      E tudo que você está fazendo agora para segurar está acelerando o fim.
+    </p>
+
+    <div class="a4">
+      <a href="#oferta" class="btn-gold">
+        <span class="btn-gold__inner">
+          QUERO ENTENDER O QUE ESTÁ ACONTECENDO
+          <svg class="btn-gold__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
+      </a>
+      <p class="hero-meta" style="margin-top:14px;">Acesso imediato · PDF · Garantia de 7 dias</p>
+    </div>
+
+    <p class="hero-meta" style="margin-top:28px;">A Psicóloga · @CodigoFemininoOfc</p>
+
+  </div>
+
+  <!-- DIREITA — foto em box com glow -->
+  <div class="hero-right">
+    <div class="hero-foto-box">
+      <img
+        class="hero-foto"
+        src="Fotos/foto%20hero.jpeg"
+        alt="A Psicóloga"
+      >
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════ AGITAÇÃO ════════ -->
+<section id="agitacao">
+  <div class="wrap">
+
+    <span class="eyebrow">O problema</span>
+    <h2 class="t-display" style="font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:24px;">
+      Você construiu uma vida com ela.<br>
+      <span style="color:var(--color-accent);">E agora sente que está perdendo tudo.</span>
+    </h2>
+
+    <p class="t-body" style="margin-bottom:14px;">
+      Não foi de uma vez. Foi acontecendo aos poucos — as conversas ficando mais curtas, o distanciamento crescendo, a sensação de dividir um espaço com alguém que está cada vez mais longe.
+    </p>
+    <p class="t-body" style="margin-bottom:28px;">
+      Você já tentou conversar. Prometeu mudanças. Talvez tenha ido à terapia de casal. Nada mudou de verdade.
+    </p>
+
+    <hr class="rule">
+
+    <p style="font-size:17px;font-weight:500;color:#E0E0E0;line-height:1.5;margin-bottom:14px;">
+      Tudo que você está fazendo para segurar está destruindo qualquer chance que resta.
+    </p>
+
+    <p class="t-body">
+      Porque o cérebro dela não responde ao que você <strong style="color:#C4C4C4;">sente</strong>. Responde ao que você <strong style="color:#C4C4C4;">sinaliza</strong>. E agora você está sinalizando: <em>"Eu não tenho mais nada além de você."</em> Em linguagem biológica, esse sinal tem um nome: <strong style="color:var(--color-accent);">baixo valor de acasalamento.</strong>
+    </p>
+
+  </div>
+</section>
+
+<!-- ════════ DIAGNÓSTICO ════════ -->
+<section id="diagnostico">
+  <div class="wrap">
+
+    <span class="eyebrow">O diagnóstico real</span>
+    <h2 class="t-display" style="font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:24px;">
+      Por que ela foi — a resposta<br>
+      <span style="color:var(--color-accent);">não é o que você pensa</span>
+    </h2>
+
+    <p class="t-body" style="margin-bottom:14px;">
+      Em algum momento dos últimos anos você parou de ter um mundo próprio. A família virou o centro. Ela virou o centro. Parecia dedicação. Para o instinto dela, foi o sinal de que o homem que ela escolheu havia desaparecido dentro do papel de marido e pai.
+    </p>
+
+    <p class="t-body">
+      <em style="color:#C0C0C0;">Hipergamia</em> — o impulso evolutivo de buscar o parceiro de maior status percebido — não é desativada pelo casamento nem pelos filhos. Quando você para de ter sua própria trajetória, o instinto dela registra: <em>"ele não é mais o mesmo homem que me atraiu."</em>
+    </p>
+
+    <div class="vc">
+      <p class="vc__label">Verdade crua</p>
+      <p class="vc__text">"Ela não foi embora de você. Foi embora da versão de você que havia desaparecido dentro do relacionamento."</p>
+    </div>
+
+    <p style="font-size:15px;color:#C4C4C4;font-weight:500;">
+      Existe um caminho de volta. Mas não é o que você está tentando.
+    </p>
+
+  </div>
+</section>
+
+<!-- ════════ AUTORA ════════ -->
+<section id="autora">
+  <div class="wrap">
+    <div class="autora-grid">
+
+      <!-- FOTO -->
+      <div class="autora-foto-wrap">
+        <img
+          class="autora-foto"
+          src="Fotos/WhatsApp%20Image%202026-05-09%20at%2020.34.18%20(1).jpeg"
+          alt="A Psicóloga"
+        >
+        <div class="autora-foto-name">
+          <p class="t-mono" style="color:var(--color-accent);margin-bottom:2px;">A Psicóloga</p>
+          <p style="font-size:11px;color:#555;font-family:var(--font-mono);letter-spacing:0.12em;text-transform:uppercase;">@CodigoFemininoOfc</p>
+        </div>
+      </div>
+
+      <!-- TEXTO -->
+      <div>
+        <span class="eyebrow">A autora</span>
+        <h2 class="t-display" style="font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:22px;">
+          Por que uma mulher<br>
+          <span style="color:var(--color-accent);">está te ensinando isso</span>
+        </h2>
+
+        <p class="t-body" style="margin-bottom:24px;">
+          Porque eu sou o outro lado da equação. Pesquiso comportamento humano há anos — sei o que as mulheres dizem que querem e o que elas respondem. São coisas diferentes.
+        </p>
+
+        <p class="t-body" style="margin-bottom:32px;">
+          Não sou coach. Não vendo esperança. Tenho dados. E esse ebook é a aplicação direta desses dados para a sua situação real.
+        </p>
+
+        <div class="vc">
+          <p class="vc__label">— A Psicóloga</p>
+          <p class="vc__text">"Eu não te digo o que você quer ouvir. Te digo o que a ciência documenta."</p>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;">
+          <div class="card" style="text-align:center;padding:18px 28px;flex:1;min-width:100px;">
+            <p style="font-family:var(--font-heading);font-size:2.4rem;font-weight:700;color:var(--color-accent);line-height:1;">10</p>
+            <p class="t-mono" style="color:#444;margin-top:6px;font-size:9px;">passos</p>
+          </div>
+          <div class="card" style="text-align:center;padding:18px 28px;flex:1;min-width:100px;">
+            <p style="font-family:var(--font-heading);font-size:2.4rem;font-weight:700;color:var(--color-accent);line-height:1;">+5</p>
+            <p class="t-mono" style="color:#444;margin-top:6px;font-size:9px;">erros fatais</p>
+          </div>
+          <div class="card" style="text-align:center;padding:18px 28px;flex:1;min-width:100px;">
+            <p style="font-family:var(--font-heading);font-size:2.4rem;font-weight:700;color:var(--color-accent);line-height:1;">7d</p>
+            <p class="t-mono" style="color:#444;margin-top:6px;font-size:9px;">garantia</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 10 PASSOS ════════ -->
+<section id="passos">
+  <div class="wrap--wide">
+
+    <div style="text-align:center;margin-bottom:40px;">
+      <span class="eyebrow">O que você vai aprender</span>
+      <h2 class="t-display" style="font-size:clamp(1.6rem,3.5vw,2.2rem);">
+        10 passos. Cada um vai contra<br>
+        <span style="color:var(--color-accent);">o que você sente vontade de fazer.</span>
+      </h2>
+    </div>
+
+    <div class="passos-grid">
+
+      <div class="passo">
+        <span class="passo-num">01</span>
+        <div><p class="passo-title">Pare Agora</p><p class="passo-desc">Por que cada mensagem reduz seu valor percebido — e o que fazer com a compulsão de entrar em contato.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">02</span>
+        <div><p class="passo-title">O Diagnóstico Real</p><p class="passo-desc">O que é erosão de marco masculino e por que ela foi embora da versão de você que desapareceu.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">03</span>
+        <div><p class="passo-title">O Poder na Sua Mão</p><p class="passo-desc">Princípio do Menor Interesse (Waller, 1938): quem quer menos controla a dinâmica. Como inverter.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">04</span>
+        <div><p class="passo-title">O Apagão Emocional</p><p class="passo-desc">Como desaparecer de verdade — não como tática, mas como ato de reconstrução genuína.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">05</span>
+        <div><p class="passo-title">Reconstruindo o Marco</p><p class="passo-desc">Os 4 pilares: propósito, limites, autonomia emocional, consistência. Começando esta semana.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">06</span>
+        <div><p class="passo-title">A Pré-Seleção</p><p class="passo-desc">Por que o interesse de outras mulheres aumenta seu valor percebido — e como construir isso de forma genuína.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">07</span>
+        <div><p class="passo-title">O Silêncio que Comunica</p><p class="passo-desc">Silêncio do covarde vs. silêncio do soberano — e por que o segundo reestrutura qualquer dinâmica.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">08</span>
+        <div><p class="passo-title">O Primeiro Contato</p><p class="passo-desc">As 3 regras: como, quando e o que dizer. Por que a maioria dos homens acelera e perde tudo aqui.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">09</span>
+        <div><p class="passo-title">Saindo da Friendzone</p><p class="passo-desc">Se você virou o hospital emocional dela, a saída existe — mas é abrupta. Como executar.</p></div>
+      </div>
+
+      <div class="passo">
+        <span class="passo-num">10</span>
+        <div><p class="passo-title">Soberania Fria</p><p class="passo-desc">Como aceitar os dois cenários — retorno ou encerramento — com a mesma estabilidade interna.</p></div>
+      </div>
+
+      <div class="bonus">
+        <span class="bonus-star">★</span>
+        <div>
+          <p class="bonus-title">Bônus: Os 5 Erros Fatais</p>
+          <p class="bonus-desc">A conversa de declaração. A mensagem de madrugada. O intermediário. O sexo sem compromisso. A mudança por encomenda. Por que cada um destrói qualquer chance de retorno.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════ PROVA SOCIAL ════════ -->
+<section id="prova">
+  <div class="wrap">
+
+    <span class="eyebrow">Resultados</span>
+    <h2 class="t-display" style="font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:28px;">
+      O que acontece quando um homem<br>
+      <span style="color:var(--color-accent);">para de fazer o que sente vontade de fazer</span>
+    </h2>
+
+    <div class="depo-grid">
+      <div class="depo">
+        <p class="depo-quote">"Quando li sobre erosão de marco, precisei parar. Era exatamente o que tinha acontecido — eu havia deixado de existir dentro do casamento."</p>
+        <p class="depo-meta">F.M. · 44 anos</p>
+      </div>
+      <div class="depo">
+        <p class="depo-quote">"Não reconquistei ela. Reconquistei eu mesmo. E quando isso aconteceu, percebi que não precisava dela da forma que pensava."</p>
+        <p class="depo-meta">T.L. · 38 anos</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════ OFERTA ════════ -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="oferta-box noise">
+
+      <span class="badge" style="margin-bottom:20px;">Acesso imediato</span>
+
+      <h2 class="t-display" style="font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:20px;">
+        O que você leva hoje
+      </h2>
+
+      <ul class="oferta-itens">
+        <li class="oferta-item">
+          <span class="oferta-icon">✦</span>
+          <span><strong>Ebook completo:</strong> 10 Passos Para Reconquistar Sua Mulher <span style="color:#444;">(PDF, acesso imediato)</span></span>
+        </li>
+        <li class="oferta-item">
+          <span class="oferta-icon">✦</span>
+          <span><strong>Bônus:</strong> Os 5 Erros Fatais</span>
+        </li>
+        <li class="oferta-item">
+          <span class="oferta-icon">✦</span>
+          <span><strong>Acesso vitalício</strong></span>
+        </li>
+      </ul>
+
+      <p class="t-small" style="margin-bottom:20px;">Uma sessão de terapia de casal custa R$ 200–500. Resolve a conversa daquela semana — não o diagnóstico real.</p>
+
+      <p class="preco-de">De R$ 67</p>
+      <p class="preco-por">R$ 29,90</p>
+      <p class="preco-sub">Pagamento único · acesso imediato</p>
+
+      <a href="#" class="btn-gold" style="margin-bottom:14px;">
+        <span class="btn-gold__inner">
+          QUERO MEU ACESSO AGORA
+          <svg class="btn-gold__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </span>
+      </a>
+
+      <p class="t-mono" style="color:#333;">Pagamento seguro · entrega imediata · garantia de 7 dias</p>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════ GARANTIA ════════ -->
+<section id="garantia">
+  <div class="wrap">
+    <div class="garantia-box">
+      <div class="garantia-icon">🛡</div>
+      <div>
+        <h3 class="garantia-title">Risco zero. Do meu lado.</h3>
+        <p class="garantia-text">Se você ler e sentir que não valeu cada centavo, me manda um e-mail em até 7 dias. Devolvo 100% — sem pergunta, sem burocracia.</p>
+        <div class="garantia-chips">
+          <span class="garantia-chip">7 dias</span>
+          <span class="garantia-chip">100% do valor</span>
+          <span class="garantia-chip">Sem perguntas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FAQ ════════ -->
+<section id="faq">
+  <div class="wrap">
+
+    <span class="eyebrow">Perguntas frequentes</span>
+
+    <div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>O casamento ainda está de pé, mas ela está se afastando. Serve?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">É exatamente para isso. Você ainda tem tempo — o que os passos de reconstrução de marco fazem enquanto o relacionamento ainda existe valem mais do que qualquer reconquista depois.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Já fizemos terapia de casal. Por que isso seria diferente?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Terapia ensina comunicação. Este ebook ensina dinâmica. Comunicar sentimentos não reconquista ninguém — o que reconquista é o que você sinaliza biologicamente. São camadas diferentes do problema.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>Temos filhos. Isso muda alguma coisa?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">A biologia não muda. O que muda é que você precisa ser mais preciso — os erros têm mais peso. O ebook foi escrito levando essa realidade em conta.</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════ CTA FINAL ════════ -->
+<section id="cta-final">
+  <div class="wrap" style="text-align:center;">
+
+    <h2 class="t-display" style="font-size:clamp(1.6rem,3.5vw,2.2rem);margin-bottom:16px;">
+      A decisão que você toma agora<br>
+      <span style="color:var(--color-accent);">vai definir o que sobra dessa vida.</span>
+    </h2>
+
+    <p class="t-body" style="max-width:480px;margin:0 auto 32px;">
+      Continuar como está não é neutralidade. É escolher ver a janela fechar enquanto você espera entender o que está acontecendo.
+    </p>
+
+    <a href="#oferta" class="btn-gold" style="margin-bottom:14px;">
+      <span class="btn-gold__inner">
+        QUERO MINHA CÓPIA AGORA
+        <svg class="btn-gold__arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </span>
+    </a>
+
+    <p class="t-mono" style="color:#333;margin-bottom:48px;">Acesso imediato · Garantia de 7 dias · Pagamento seguro</p>
+
+    <p class="t-serif" style="font-size:15px;color:#3A3A3A;max-width:400px;margin:0 auto;">"Eu não te digo o que você quer ouvir. Te digo o que a ciência documenta."</p>
+    <p class="t-mono" style="color:var(--color-accent);margin-top:10px;">— A Psicóloga</p>
+
+  </div>
+</section>
+
+<!-- ════════ FOOTER ════════ -->
+<footer>
+  <p>© 2025 A Psicóloga · @CodigoFemininoOfc · Todos os direitos reservados</p>
+</footer>
+
+<!-- UnicornStudio -->
+<script type="text/javascript">
+  !function(){
+    if(!window.UnicornStudio){
+      window.UnicornStudio={isInitialized:!1};
+      var i=document.createElement("script");
+      i.src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.30/dist/unicornStudio.umd.js";
+      i.onload=function(){ window.UnicornStudio.isInitialized||(UnicornStudio.init(),window.UnicornStudio.isInitialized=!0) };
+      (document.head||document.body).appendChild(i);
+    }
+  }();
+</script>
+
+<!-- FAQ accordion -->
+<script>
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+
+</body>
+</html>

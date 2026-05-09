@@ -1,0 +1,368 @@
+/* ============================================================
+   DESIGN SYSTEM — 10 Passos Para Reconquistar Sua Mulher
+   A Psicóloga · @CodigoFemininoOfc
+   Geometry: Aurelia Nexus (11px card radius, bento, hover lift)
+   Palette & type: proprietary (gold + dark + Playfair/Oswald/DM Sans)
+   ============================================================ */
+
+/* ── LAYER 1: PRIMITIVOS ── */
+:root {
+
+  /* Neutrals */
+  --primitive-black:        #080808;
+  --primitive-ink:          #0E0E0E;
+  --primitive-obsidian:     #141414;
+  --primitive-carbon:       #1C1C1C;
+  --primitive-ash:          #2A2A2A;
+  --primitive-smoke:        #3D3D3D;
+  --primitive-grey-400:     #6B6B6B;
+  --primitive-grey-300:     #999999;
+  --primitive-grey-200:     #C4C4C4;
+  --primitive-off-white:    #F0EDE8;
+  --primitive-white:        #FAFAFA;
+
+  /* Gold — acento primário */
+  --primitive-gold-900:     #3D2B00;
+  --primitive-gold-700:     #7A5500;
+  --primitive-gold-500:     #C89B00;
+  --primitive-gold-400:     #D4A800;
+  --primitive-gold-300:     #E2B800;
+  --primitive-gold-200:     #F0CC2A;
+  --primitive-gold-100:     #FAE068;
+
+  /* Crimson — urgência / verdade crua */
+  --primitive-red-800:      #5C0A0A;
+  --primitive-red-600:      #991414;
+  --primitive-red-400:      #CC1F1F;
+  --primitive-red-200:      #E84040;
+
+  /* Stone — contraste quente */
+  --primitive-stone-800:    #1A1612;
+  --primitive-stone-600:    #2E2820;
+  --primitive-stone-400:    #4A4035;
+  --primitive-stone-200:    #7A6E60;
+
+/* ── LAYER 2: SEMÂNTICOS ── */
+
+  /* Backgrounds */
+  --color-bg-base:          var(--primitive-black);
+  --color-bg-surface:       var(--primitive-obsidian);
+  --color-bg-elevated:      var(--primitive-carbon);
+  --color-bg-warm:          var(--primitive-stone-800);
+  --color-bg-invert:        var(--primitive-off-white);
+
+  /* Texto */
+  --color-text-primary:     var(--primitive-white);
+  --color-text-secondary:   var(--primitive-grey-200);
+  --color-text-muted:       var(--primitive-grey-400);
+  --color-text-invert:      var(--primitive-black);
+  --color-text-gold:        var(--primitive-gold-300);
+  --color-text-gold-bright: var(--primitive-gold-100);
+
+  /* Acento principal */
+  --color-accent:           var(--primitive-gold-300);
+  --color-accent-hover:     var(--primitive-gold-200);
+  --color-accent-dim:       var(--primitive-gold-500);
+  --color-accent-bg:        var(--primitive-gold-900);
+
+  /* Urgência */
+  --color-danger:           var(--primitive-red-400);
+  --color-danger-dim:       var(--primitive-red-600);
+
+  /* Bordas */
+  --color-border-subtle:    var(--primitive-ash);
+  --color-border-default:   var(--primitive-smoke);
+  --color-border-accent:    var(--primitive-gold-700);
+  --color-border-strong:    var(--primitive-gold-400);
+
+  /* ── LAYER 3: TIPOGRAFIA ── */
+
+  /* Fontes */
+  --font-display:           'Playfair Display', 'Georgia', serif;
+  --font-heading:           'Oswald', 'Impact', sans-serif;
+  --font-body:              'DM Sans', 'Inter', system-ui, sans-serif;
+  --font-mono:              'JetBrains Mono', 'Courier New', monospace;
+
+  /* Escala de tamanho (fluid) */
+  --text-2xs:               0.625rem;   /* 10px */
+  --text-xs:                0.75rem;    /* 12px */
+  --text-sm:                0.875rem;   /* 14px */
+  --text-base:              1rem;       /* 16px */
+  --text-lg:                1.125rem;   /* 18px */
+  --text-xl:                1.25rem;    /* 20px */
+  --text-2xl:               1.5rem;     /* 24px */
+  --text-3xl:               1.875rem;   /* 30px */
+  --text-4xl:               2.25rem;    /* 36px */
+  --text-5xl:               3rem;       /* 48px */
+  --text-6xl:               3.75rem;    /* 60px */
+  --text-7xl:               4.5rem;     /* 72px */
+  --text-8xl:               6rem;       /* 96px */
+
+  /* Peso */
+  --font-weight-regular:    400;
+  --font-weight-medium:     500;
+  --font-weight-semibold:   600;
+  --font-weight-bold:       700;
+  --font-weight-black:      900;
+
+  /* Leading */
+  --leading-tight:          1.1;
+  --leading-snug:           1.25;
+  --leading-normal:         1.5;
+  --leading-relaxed:        1.65;
+  --leading-loose:          1.8;
+
+  /* Tracking */
+  --tracking-tight:         -0.04em;
+  --tracking-snug:          -0.02em;
+  --tracking-normal:        0;
+  --tracking-wide:          0.06em;
+  --tracking-wider:         0.12em;
+  --tracking-widest:        0.2em;
+
+  /* ── LAYER 3: ESPAÇAMENTO ── */
+
+  --space-1:   0.25rem;    /* 4px */
+  --space-2:   0.5rem;     /* 8px */
+  --space-3:   0.75rem;    /* 12px */
+  --space-4:   1rem;       /* 16px */
+  --space-5:   1.25rem;    /* 20px */
+  --space-6:   1.5rem;     /* 24px */
+  --space-8:   2rem;       /* 32px */
+  --space-10:  2.5rem;     /* 40px */
+  --space-12:  3rem;       /* 48px */
+  --space-16:  4rem;       /* 64px */
+  --space-20:  5rem;       /* 80px */
+  --space-24:  6rem;       /* 96px */
+  --space-32:  8rem;       /* 128px */
+  --space-40:  10rem;      /* 160px */
+
+  /* ── LAYER 3: BORDAS & RAIOS ── */
+  /* Primitivos */
+  --radius-none:    0;
+  --radius-xs:      2px;
+  --radius-sm:      4px;
+  --radius-md:      6px;
+  --radius-lg:      10px;
+  --radius-xl:      16px;
+  --radius-2xl:     24px;
+  --radius-full:    9999px;
+
+  /* Semânticos de componente (Aurelia Nexus geometry) */
+  --radius-card:    11px;   /* raio padrão de todos os cards — bento feel */
+  --radius-control: 11px;   /* botões, inputs, badges */
+  --radius-pill:    9999px; /* tags inline, chips */
+  --radius-sharp:   0;      /* uso pontual: blocos de impacto / hero */
+
+  --border-thin:    1px;
+  --border-base:    2px;
+  --border-thick:   3px;
+  --border-heavy:   4px;
+
+  /* ── LAYER 3: SOMBRAS ── */
+
+  --shadow-glow-gold:   0 0 24px rgba(226, 184, 0, 0.22);
+  --shadow-glow-strong: 0 0 48px rgba(226, 184, 0, 0.38);
+  --shadow-lift:        0 8px 32px rgba(0,0,0,0.55);       /* hover lift Aurelia */
+  --shadow-deep:        0 20px 64px rgba(0,0,0,0.8);
+  --shadow-card:        0 2px 0 rgba(255,255,255,0.04),     /* top highlight */
+                        0 4px 16px rgba(0,0,0,0.5);         /* depth */
+  --shadow-card-hover:  0 2px 0 rgba(255,255,255,0.06),
+                        0 16px 40px rgba(0,0,0,0.7);
+
+  /* ── LAYER 3: MOTION (Aurelia Nexus) ── */
+
+  --ease-out:         cubic-bezier(0.0, 0, 0.2, 1);
+  --ease-in-out:      cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:      cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-decelerate:  cubic-bezier(0.05, 0.7, 0.1, 1.0);   /* masked reveal */
+
+  --duration-instant: 80ms;
+  --duration-fast:    150ms;
+  --duration-base:    250ms;
+  --duration-slow:    400ms;
+  --duration-slower:  600ms;
+  --duration-reveal:  800ms;  /* staggered entrance */
+
+  /* Stagger delays para bento grid */
+  --stagger-1: 0ms;
+  --stagger-2: 80ms;
+  --stagger-3: 160ms;
+  --stagger-4: 240ms;
+  --stagger-5: 320ms;
+
+  /* ── LAYER 3: ESPAÇAMENTO (alinhado ao base-8 da Aurelia) ── */
+  /* base: 8px · gap: 16px · card-padding: 24px · section: 80px */
+  --space-base:         8px;           /* base unit */
+  --space-gap:          16px;          /* gap padrão entre itens */
+  --space-card-padding: 24px;          /* padding interno de cards */
+  --space-section:      80px;          /* section-padding vertical */
+
+  /* ── LAYOUT ── */
+
+  --container-sm:   640px;
+  --container-md:   768px;
+  --container-lg:   1024px;
+  --container-xl:   1280px;
+  --container-2xl:  1440px;
+
+  --section-gap:    var(--space-32);
+  --content-gap:    var(--space-16);
+
+  /* ── LAYER 3: TOKENS DE COMPONENTE ── */
+
+  /* Card */
+  --card-bg:            var(--color-bg-surface);
+  --card-border:        1px solid rgba(255,255,255,0.07);
+  --card-radius:        var(--radius-card);
+  --card-padding:       var(--space-card-padding);
+  --card-shadow:        var(--shadow-card);
+  --card-shadow-hover:  var(--shadow-card-hover);
+  --card-transition:    transform var(--duration-base) var(--ease-out),
+                        box-shadow var(--duration-base) var(--ease-out);
+  --card-hover-lift:    translateY(-4px);  /* hover lift Aurelia */
+
+  /* Button primary */
+  --btn-primary-bg:         var(--color-accent);
+  --btn-primary-color:      var(--color-text-invert);
+  --btn-primary-radius:     var(--radius-control);
+  --btn-primary-bg-hover:   var(--color-accent-hover);
+  --btn-primary-shadow:     var(--shadow-glow-gold);
+  --btn-primary-shadow-hover: var(--shadow-glow-strong);
+
+  /* Button ghost */
+  --btn-ghost-border:   1px solid rgba(255,255,255,0.12);
+  --btn-ghost-radius:   var(--radius-control);
+
+  /* Badge */
+  --badge-radius:       var(--radius-pill);
+
+  /* Mono label (Aurelia: JetBrains Mono para metadata técnico) */
+  --label-font:         var(--font-mono);
+  --label-size:         var(--text-xs);
+  --label-weight:       var(--font-weight-semibold);
+  --label-tracking:     var(--tracking-widest);
+
+  /* ── LAYER 3: LIGHTING & ATMOSPHERE (Aurelia Nexus v2) ──
+     Sistema de iluminação ambiente em camadas.
+     Uso: background: var(--light-*), var(--color-bg-base);
+  ─────────────────────────────────────────────────────── */
+
+  /* Luz radial gold — ponto focal acima do centro (hero) */
+  --light-gold-hero:
+    radial-gradient(ellipse 80% 55% at 50% -5%,
+      rgba(226,184,0,0.20) 0%,
+      rgba(226,184,0,0.05) 45%,
+      transparent 70%);
+
+  /* Luz radial gold — canto superior esquerdo */
+  --light-gold-top-left:
+    radial-gradient(ellipse 55% 45% at -5% 0%,
+      rgba(226,184,0,0.16) 0%,
+      transparent 60%);
+
+  /* Luz radial gold — canto superior direito */
+  --light-gold-top-right:
+    radial-gradient(ellipse 55% 45% at 105% 0%,
+      rgba(226,184,0,0.14) 0%,
+      transparent 60%);
+
+  /* Luz radial gold — centro difusa (cards, seções internas) */
+  --light-gold-center:
+    radial-gradient(ellipse 60% 60% at 50% 50%,
+      rgba(226,184,0,0.09) 0%,
+      transparent 70%);
+
+  /* Luz quente no rodapé (profundidade, terra) */
+  --light-warm-base:
+    radial-gradient(ellipse 100% 40% at 50% 110%,
+      rgba(80,40,0,0.35) 0%,
+      transparent 65%);
+
+  /* Luz fria/escura (profundidade lateral) */
+  --light-dark-vignette:
+    radial-gradient(ellipse 120% 100% at 50% 50%,
+      transparent 40%,
+      rgba(0,0,0,0.6) 100%);
+
+  /* ── COMPOSIÇÕES PRONTAS ──
+     Copiar direto no background da seção:
+  */
+  /* Hero: luz vinda de cima */
+  --bg-hero:
+    var(--light-gold-hero),
+    var(--light-warm-base),
+    var(--color-bg-base);
+
+  /* Seção: luz sutil lateral */
+  --bg-section-lit:
+    var(--light-gold-top-left),
+    var(--color-bg-base);
+
+  /* Card premium: luz centrada */
+  --bg-card-lit:
+    var(--light-gold-center),
+    var(--color-bg-surface);
+
+  /* Seção escura com profundidade */
+  --bg-section-deep:
+    var(--light-dark-vignette),
+    var(--light-warm-base),
+    var(--color-bg-base);
+
+  /* ── INSET GLOW (luz interior dos cards) ── */
+
+  /* Card com reflexo no topo — simula superfície iluminada */
+  --shadow-inset-top:
+    inset 0 1px 0 rgba(255,255,255,0.07);
+
+  /* Card com brilho gold interior */
+  --shadow-inset-gold:
+    inset 0 1px 0 rgba(226,184,0,0.18),
+    inset 0 0 32px rgba(226,184,0,0.05);
+
+  /* Card elevado com todos os efeitos */
+  --shadow-card-premium:
+    inset 0 1px 0 rgba(255,255,255,0.07),  /* highlight topo */
+    0 2px 0 rgba(0,0,0,0.3),               /* separação de fundo */
+    0 8px 32px rgba(0,0,0,0.55),           /* profundidade */
+    0 0 0 1px rgba(255,255,255,0.05);      /* borda sutil */
+
+  --shadow-card-premium-hover:
+    inset 0 1px 0 rgba(226,184,0,0.15),
+    0 2px 0 rgba(0,0,0,0.3),
+    0 20px 60px rgba(0,0,0,0.7),
+    0 0 0 1px rgba(226,184,0,0.15);
+
+  /* ── GRADIENT BORDERS ── */
+  /* Aplicar via pseudo-element ::before com position:absolute, inset:-1px */
+
+  /* Borda gradiente gold (canto superior esquerdo → fade) */
+  --gradient-border-gold:
+    linear-gradient(135deg,
+      rgba(226,184,0,0.7) 0%,
+      rgba(226,184,0,0.2) 30%,
+      rgba(226,184,0,0.0) 60%);
+
+  /* Borda gradiente sutil (branco → transparente) */
+  --gradient-border-subtle:
+    linear-gradient(135deg,
+      rgba(255,255,255,0.14) 0%,
+      rgba(255,255,255,0.03) 50%,
+      rgba(255,255,255,0.00) 100%);
+
+  /* Borda gradiente hero (linha gold no topo) */
+  --gradient-border-top:
+    linear-gradient(90deg,
+      transparent 0%,
+      rgba(226,184,0,0.8) 30%,
+      rgba(226,184,0,0.8) 70%,
+      transparent 100%);
+
+  /* ── NOISE TEXTURE ──
+     Adicionar como pseudo-element com opacity var(--noise-opacity)
+     e background-image: url("data:image/svg+xml,...")
+  */
+  --noise-opacity:  0.035;  /* sutil — presença, não distração */
+  --noise-opacity-strong: 0.06;  /* para superfícies escuras */
+}
